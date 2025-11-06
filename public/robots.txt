@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Disallow admin area
+Disallow: /admin/
+
+# Disallow storage directory
+Disallow: /storage/
+
+# Disallow config and app directories
+Disallow: /config/
+Disallow: /app/
+
+# Sitemap location
+Sitemap: http://localhost/sekolah/sitemap.xml

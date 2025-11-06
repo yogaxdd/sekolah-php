@@ -1,0 +1,83 @@
+========================================
+CARA LOGIN KE ADMIN PANEL
+========================================
+
+URL ADMIN:
+http://localhost/sekolah/admin
+
+atau
+
+http://localhost/sekolah/public/admin
+
+========================================
+
+AKUN DEFAULT:
+
+ADMIN (Full Access):
+Email    : admin@sekolah.com
+Password : admin123
+
+EDITOR (Limited Access):
+Email    : editor@sekolah.com
+Password : admin123
+
+========================================
+
+LANGKAH LOGIN:
+
+1. Buka browser
+2. Ketik: http://localhost/sekolah/admin
+3. Masukkan email: admin@sekolah.com
+4. Masukkan password: admin123
+5. Klik tombol "Login"
+
+========================================
+
+TROUBLESHOOTING:
+
+Problem: "Silakan login terlebih dahulu"
+Solution: 
+- Pastikan Anda mengakses /admin bukan halaman lain
+- Clear cookies/cache browser
+- Gunakan mode incognito
+
+Problem: "Email atau password salah"
+Solution:
+- Pastikan email: admin@sekolah.com (huruf kecil semua)
+- Pastikan password: admin123 (tanpa spasi)
+- Database sudah di-import dengan benar
+
+Problem: Halaman tidak ditemukan
+Solution:
+- Pastikan URL: http://localhost/sekolah/admin
+- Atau coba: http://localhost/sekolah/public/admin/index.php?route=login
+
+========================================
+
+SETELAH LOGIN:
+
+Anda akan masuk ke Dashboard Admin dengan menu:
+- Dashboard (statistik)
+- Berita (kelola berita)
+- Pengumuman
+- Halaman
+- Event
+- Galeri
+- Dokumen
+- Guru & Staf
+- PPDB (kelola pendaftar)
+- Kategori & Tag
+- Users (khusus admin)
+- Pengaturan (khusus admin)
+
+========================================
+
+GANTI PASSWORD:
+
+1. Login sebagai admin
+2. Klik menu "Users"
+3. Edit user admin
+4. Masukkan password baru
+5. Klik "Update"
+
+========================================

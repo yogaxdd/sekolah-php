@@ -1,0 +1,75 @@
+========================================
+CARA MENGAKTIFKAN GD EXTENSION DI XAMPP
+========================================
+
+GD Extension diperlukan untuk:
+- Resize gambar otomatis
+- Membuat thumbnail
+- Manipulasi gambar
+
+========================================
+
+LANGKAH-LANGKAH:
+
+1. BUKA FILE PHP.INI
+   - Lokasi: C:\xampp\php\php.ini
+   - Buka dengan Notepad atau text editor
+
+2. CARI BARIS EXTENSION GD
+   - Tekan Ctrl+F
+   - Cari: extension=gd
+   - Atau cari: ;extension=gd
+
+3. AKTIFKAN EXTENSION
+   - Jika ada tanda ; di depan, hapus tanda ;
+   - Dari: ;extension=gd
+   - Menjadi: extension=gd
+
+4. SAVE FILE
+   - Simpan perubahan (Ctrl+S)
+
+5. RESTART APACHE
+   - Buka XAMPP Control Panel
+   - Klik "Stop" pada Apache
+   - Tunggu beberapa detik
+   - Klik "Start" pada Apache
+
+========================================
+
+VERIFIKASI:
+
+Buat file test.php di htdocs:
+<?php
+phpinfo();
+?>
+
+Akses: http://localhost/test.php
+Cari "gd" - jika ada section GD, berarti sudah aktif
+
+========================================
+
+ALTERNATIF JIKA TIDAK BISA:
+
+Website tetap berfungsi tanpa GD, hanya:
+- Thumbnail tidak dibuat otomatis
+- Gambar tidak di-resize
+- Gambar original yang digunakan
+
+Upload tetap berhasil!
+
+========================================
+
+TROUBLESHOOTING:
+
+Problem: File php.ini tidak ada
+Solution: Cari di C:\xampp\php\php.ini-development
+          Copy dan rename jadi php.ini
+
+Problem: Extension gd tidak ada di php.ini
+Solution: Tambahkan baris baru: extension=gd
+
+Problem: Apache tidak bisa start setelah edit
+Solution: Cek syntax php.ini, pastikan tidak ada typo
+          Restore backup php.ini jika ada
+
+========================================

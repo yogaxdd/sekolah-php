@@ -1,0 +1,98 @@
+========================================
+PANDUAN INSTALASI WEBSITE SEKOLAH
+========================================
+
+PERSYARATAN SISTEM:
+- XAMPP (PHP 7.4+, MySQL 5.7+)
+- Extension PHP: mysqli, gd, fileinfo
+- Web Browser modern
+
+LANGKAH INSTALASI:
+
+1. COPY PROJECT
+   - Copy folder 'web_sekolah' ke C:\xampp\htdocs\
+
+2. BUAT DATABASE
+   - Jalankan XAMPP Control Panel
+   - Start Apache dan MySQL
+   - Buka http://localhost/phpmyadmin
+   - Klik tab "Import"
+   - Pilih file "database.sql" dari folder project
+   - Klik "Go" untuk import
+
+3. KONFIGURASI
+   - Buka file config/db.php
+   - Pastikan konfigurasi database sudah benar:
+     * DB_HOST: localhost
+     * DB_USER: root
+     * DB_PASS: (kosongkan)
+     * DB_NAME: sekolah_db
+
+   - Buka file config/app.php
+   - Sesuaikan BASE_URL jika perlu:
+     * define('BASE_URL', 'http://localhost/sekolah');
+
+4. BUAT FOLDER UPLOAD
+   Buat folder-folder berikut di storage/uploads/:
+   - news/
+   - gallery/
+   - documents/
+   - teachers/
+   - staff/
+   - settings/
+
+5. AKSES WEBSITE
+   - Frontend: http://localhost/sekolah
+   - Admin Panel: http://localhost/sekolah/admin
+
+6. LOGIN ADMIN
+   Email: admin@sekolah.com
+   Password: admin123
+
+TROUBLESHOOTING:
+
+Problem: "Connection failed"
+Solution: Pastikan MySQL sudah running di XAMPP
+
+Problem: "mod_rewrite not working"
+Solution: 
+- Buka xampp/apache/conf/httpd.conf
+- Cari dan uncomment: LoadModule rewrite_module modules/mod_rewrite.so
+- Restart Apache
+
+Problem: Upload file gagal
+Solution:
+- Pastikan folder storage/uploads/ ada dan writable
+- Cek php.ini: upload_max_filesize = 10M, post_max_size = 10M
+
+Problem: Error 404 pada halaman
+Solution:
+- Pastikan mod_rewrite aktif
+- Cek file .htaccess ada di folder public/
+
+FITUR UTAMA:
+✓ Manajemen Berita dengan kategori & tag
+✓ Pengumuman sekolah
+✓ Kalender event/agenda
+✓ Galeri foto dengan lightbox
+✓ Download dokumen
+✓ Form PPDB online
+✓ Manajemen guru & staf
+✓ Admin panel lengkap
+✓ SEO friendly (sitemap, meta tags)
+✓ Responsive design
+
+KEAMANAN:
+✓ Password hashing (bcrypt)
+✓ Prepared statements (anti SQL injection)
+✓ CSRF protection
+✓ XSS protection
+✓ File upload validation
+✓ Role-based access control
+
+SUPPORT:
+Untuk bantuan lebih lanjut, baca file README.md
+
+========================================
+Selamat menggunakan!
+========================================

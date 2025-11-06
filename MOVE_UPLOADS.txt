@@ -1,0 +1,57 @@
+========================================
+PINDAHKAN FOLDER UPLOADS
+========================================
+
+File yang sudah diupload perlu dipindahkan ke lokasi baru.
+
+DARI:
+C:\xampp\htdocs\sekolah\storage\uploads\
+
+KE:
+C:\xampp\htdocs\sekolah\public\uploads\
+
+========================================
+
+LANGKAH-LANGKAH:
+
+1. Buka Windows Explorer
+
+2. Buka folder:
+   C:\xampp\htdocs\sekolah\storage\uploads\
+
+3. Copy semua folder di dalamnya:
+   - news/
+   - gallery/
+   - documents/
+   - teachers/
+   - staff/
+   - settings/
+   - dll
+
+4. Paste ke folder:
+   C:\xampp\htdocs\sekolah\public\uploads\
+
+5. Struktur akhir:
+   C:\xampp\htdocs\sekolah\public\uploads\news\
+   C:\xampp\htdocs\sekolah\public\uploads\gallery\
+   dst...
+
+========================================
+
+ATAU BUAT FOLDER BARU:
+
+Jika belum ada file, cukup buat folder:
+C:\xampp\htdocs\sekolah\public\uploads\
+
+Folder akan otomatis dibuat saat upload.
+
+========================================
+
+SETELAH PINDAH:
+
+Refresh browser dan gambar akan muncul!
+
+URL gambar sekarang:
+http://localhost/sekolah/uploads/news/namafile.png
+
+========================================
